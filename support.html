@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wayfarer 支援與常見問題</title>
+<meta name="description" content="Wayfarer 旅程規劃與分帳 App 的使用說明、常見問題與聯絡方式">
+<style>
+  :root {
+    --bg: #F5EDD6;
+    --surface: #EFE4C8;
+    --ink: #2C1E0F;
+    --ink-light: #5C4A35;
+    --ink-faint: #8C7A65;
+    --forest: #3D5A3E;
+    --brick: #B85A3A;
+    --gold: #C4902A;
+    --border: #D4B896;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1E1710;
+      --surface: #2A2018;
+      --ink: #EDE0C0;
+      --ink-light: #BDAA90;
+      --ink-faint: #8C7A65;
+      --forest: #5A8A5C;
+      --brick: #C8705A;
+      --gold: #D4A83A;
+      --border: #4A3828;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+    line-height: 1.8;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  header { text-align: center; margin-bottom: 32px; }
+  .brand { color: var(--gold); letter-spacing: .2em; font-size: 13px; font-family: system-ui, sans-serif; }
+  h1 { font-size: 28px; margin: 8px 0 4px; }
+  .meta { color: var(--ink-faint); font-size: 14px; font-family: system-ui, sans-serif; }
+  .ornament { display: flex; align-items: center; gap: 12px; color: var(--gold); margin: 24px 0; }
+  .ornament::before, .ornament::after { content: ""; flex: 1; height: 1px; background: var(--gold); opacity: .6; }
+  h2 { font-size: 20px; color: var(--forest); margin: 36px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 16px; margin: 20px 0 4px; }
+  p, li { color: var(--ink); font-size: 16px; }
+  ul { padding-left: 1.4em; }
+  li { margin: 4px 0; }
+  .muted { color: var(--ink-light); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 16px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--border); }
+  th { color: var(--ink-light); font-weight: 600; font-family: system-ui, sans-serif; font-size: 13px; }
+  td:first-child { white-space: nowrap; }
+  .table-wrap { overflow-x: auto; }
+  a { color: var(--forest); }
+  strong { color: var(--brick); font-weight: 600; }
+  footer { margin-top: 48px; text-align: center; color: var(--ink-faint); font-size: 13px; font-family: system-ui, sans-serif; }
+  details { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 8px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">WAYFARER</div>
+    <h1>支援與常見問題</h1>
+    <div class="meta">旅行手帳 · 行程規劃 · 旅伴分帳</div>
+  </header>
+
+  <div class="card">
+    <strong>聯絡我們</strong>
+    <p>使用上遇到問題、發現錯誤或有功能建議，歡迎來信：<a href="mailto:yugochentest@gmail.com">yugochentest@gmail.com</a></p>
+    <p class="muted">來信時請附上手機型號、iOS 版本與問題發生的步驟，我們會盡快回覆。</p>
+  </div>
+
+  <h2>開始使用</h2>
+  <details><summary>怎麼建立旅程？</summary>
+    <p>使用 Apple 或 Google 帳號登入後，在首頁按右下角「新旅程」，填入名稱、目的地、日期與基準貨幣即可。訪客模式無法建立旅程。</p></details>
+  <details><summary>怎麼邀請旅伴加入？</summary>
+    <p>進入旅程後點右上角的成員圖示，可以看到 6 碼邀請碼。旅伴在首頁點「有邀請碼嗎？」輸入邀請碼就能加入。</p></details>
+  <details><summary>訪客模式有什麼限制？</summary>
+    <p>訪客可以加入旅程、查看行程與費用、記帳，但不能建立新旅程。訪客帳號只綁定在這台裝置上，刪除 App 後就無法再回到原本的訪客身分。</p></details>
+
+  <h2>行程</h2>
+  <details><summary>雨天備案和口袋清單是什麼？</summary>
+    <p>雨天備案是某一天下雨時的替代行程；口袋清單是想去但還沒決定哪天去的地方。點行程項目可以在「行程／雨天備案／口袋清單」之間移動。</p></details>
+  <details><summary>誰可以編輯行程？</summary>
+    <p>行程只有旅程建立者可以新增和修改，其他成員可以查看。</p></details>
+  <details><summary>分享連結會讓別人看到費用嗎？</summary>
+    <p>不會。唯讀分享連結只會顯示旅程資訊、行程與每日資訊，不包含任何費用與成員名單。</p></details>
+
+  <h2>記帳與結算</h2>
+  <details><summary>匯率從哪裡來？</summary>
+    <p>依當日匯率自動換算成旅程的基準貨幣，每天更新一次。記帳時會保存當下使用的匯率，之後匯率變動不會影響已記錄的費用。</p></details>
+  <details><summary>誰可以修改或刪除費用？</summary>
+    <p>所有成員都能新增費用；修改與刪除限旅程建立者或該筆費用的記帳人。</p></details>
+  <details><summary>依品項分攤怎麼算？</summary>
+    <p>每個品項由勾選的人平分，總額與品項合計的差額（例如服務費、折扣）會依每個人的份量按比例分配，總和一定等於實際付款金額。</p></details>
+  <details><summary>結算的轉帳建議是怎麼來的？</summary>
+    <p>App 會先算出每個人應收或應付的淨額，再用負債簡化演算法，以最少的轉帳筆數結清。</p></details>
+
+  <h2>帳號與隱私</h2>
+  <details><summary>怎麼刪除帳號？</summary>
+    <p>首頁右上角人像圖示 →「個人資料與主題」→ 最下方「刪除帳號」。你建立的旅程會轉給其他成員，只剩自己的旅程會一併刪除；你在別人旅程中的費用記錄會保留並匿名化，讓旅伴的結算維持正確。</p></details>
+  <details><summary>我的資料會被怎麼使用？</summary>
+    <p>請參考 <a href="privacy.html">隱私權政策</a>。我們不放廣告、不追蹤、也不販售任何資料。</p></details>
+
+  <div class="ornament">◆</div>
+  <footer>© 2026 Wayfarer · <a href="privacy.html">隱私權政策</a></footer>
+</main>
+</body>
+</html>
